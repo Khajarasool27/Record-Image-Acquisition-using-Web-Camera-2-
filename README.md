@@ -54,9 +54,6 @@ if ret:
 cap.release()
 ```
 
-### OUTPUT:
-<img width="513" height="415" alt="image" src="https://github.com/user-attachments/assets/406415a3-1503-436b-b4c6-d1760cac7ef7" />
-
 
 ### 3. Read and Display the Captured Image
 
