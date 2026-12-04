@@ -55,7 +55,8 @@ cap.release()
 ```
 
 ### OUTPUT:
-<img width="1675" height="426" alt="image" src="https://github.com/user-attachments/assets/c8710761-dae5-44f1-a609-8f0a555a18c0" />
+<img width="513" height="415" alt="image" src="https://github.com/user-attachments/assets/406415a3-1503-436b-b4c6-d1760cac7ef7" />
+
 
 ### 3. Read and Display the Captured Image
 
@@ -67,6 +68,9 @@ plt.title("Captured Frame")
 plt.axis("off")
 plt.show()
 ```
+### OUTPUT:
+<img width="487" height="360" alt="image" src="https://github.com/user-attachments/assets/a1f9dbe6-d45a-4597-9d6b-8033889ec34b" />
+
 
 ### 4. Display Consecutive Webcam Frames
 
@@ -90,6 +94,9 @@ for i in range(50):
 
 cap.release()
 ```
+### OUTPUT:
+<img width="483" height="297" alt="image" src="https://github.com/user-attachments/assets/5d4ab7b7-4f03-4cad-99b5-842c0b384297" />
+
 
 ### 5. Resize Webcam Frames
 
@@ -116,6 +123,8 @@ for i in range(50):
 
 cap.release()
 ```
+## output:
+<img width="242" height="366" alt="image" src="https://github.com/user-attachments/assets/cd3027b8-7145-4abc-97ef-45c3dd0e4bde" />
 
 ### 6. Rotate Webcam Frames
 
@@ -145,6 +154,9 @@ for i in range(50):
 
 cap.release()
 ```
+## OUTPUT:
+<img width="267" height="370" alt="image" src="https://github.com/user-attachments/assets/30375be7-e9fc-4a5e-86e0-8966e8e1bd2f" />
+
 
 ## Result
 
